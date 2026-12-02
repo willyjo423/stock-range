@@ -1,8 +1,9 @@
 {
   "asof": "2026-12-02",
-  "scan_at": "2026-12-02T13:08:07+00:00",
+  "scan_at": "2026-12-02T15:07:18+00:00",
   "scans": [
-    "1308"
+    "1308",
+    "1507"
   ],
   "tickers": [
     {
@@ -307,7 +308,8 @@
           "score": 2.72,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "META",
@@ -459,7 +461,8 @@
           "score": 1.76,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "NVDA",
@@ -712,7 +715,8 @@
           "score": 0.12,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AMZN",
@@ -796,7 +800,8 @@
           "score": 0.46,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AVGO",
@@ -1066,7 +1071,43 @@
           "score": 0.38,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
+    },
+    {
+      "ticker": "LEN",
+      "spot": 80.3,
+      "n_contracts": 1,
+      "premium": 284060,
+      "call_premium": 284060,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 3.17,
+      "max_vol_oi": 101.6,
+      "nearest_dte": 2,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "LEN261204C00080000",
+          "right": "C",
+          "strike": 80.0,
+          "expiry": "2026-12-04",
+          "dte": 2,
+          "premium": 284060,
+          "volume": 2029,
+          "open_interest": 20,
+          "vol_oi": 101.6,
+          "mid": 1.4,
+          "burst": 1.0,
+          "side": "mid",
+          "iv": 0.481,
+          "score": 3.17,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-02T15:07:18+00:00"
     },
     {
       "ticker": "AAPL",
@@ -1236,6 +1277,41 @@
       ]
     },
     {
+      "ticker": "SNDK",
+      "spot": 89.1,
+      "n_contracts": 1,
+      "premium": 564960,
+      "call_premium": 564960,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 1.81,
+      "max_vol_oi": 1.06,
+      "nearest_dte": 2,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "SNDK261204C00088000",
+          "right": "C",
+          "strike": 88.0,
+          "expiry": "2026-12-04",
+          "dte": 2,
+          "premium": 564960,
+          "volume": 1056,
+          "open_interest": 999,
+          "vol_oi": 1.06,
+          "mid": 5.35,
+          "burst": 1.0,
+          "side": "at bid",
+          "iv": 1.497,
+          "score": 1.81,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-02T15:07:18+00:00"
+    },
+    {
       "ticker": "GOOGL",
       "spot": 299.98,
       "n_contracts": 1,
@@ -1307,8 +1383,8 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 92966,
-    "snapshots_today": 1,
-    "first_scan_of_day": true,
+    "snapshots_today": 2,
+    "first_scan_of_day": false,
     "chain_quality": {
       "rows": 92966,
       "tickers": 502,
@@ -1320,18 +1396,18 @@
       "oi_missing": 0.0029473140718111997,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.0795236968354022,
+      "zero_volume_share": 0.07899662242110018,
       "usable": true
     },
     "gate_survivors": {
       "dte": 44304,
-      "atm": 14789,
-      "premium": 11601,
+      "atm": 14531,
+      "premium": 2604,
       "low_oi": 83604,
-      "new_positioning": 20828,
-      "quote": 11575
+      "new_positioning": 19183,
+      "quote": 38912
     },
-    "flagged_contracts": 97
+    "flagged_contracts": 14
   },
   "errors": {
     "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
