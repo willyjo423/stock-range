@@ -1,0 +1,180 @@
+{
+  "asof": "2026-12-04",
+  "scan_at": "2026-12-04T10:26:21+00:00",
+  "scans": [
+    "1026"
+  ],
+  "tickers": [
+    {
+      "ticker": "FFIV",
+      "spot": 391.9,
+      "n_contracts": 1,
+      "premium": 450240,
+      "call_premium": 450240,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 3.78,
+      "max_vol_oi": 52.11,
+      "nearest_dte": 14,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "FFIV261218C00410000",
+          "right": "C",
+          "strike": 410.0,
+          "expiry": "2026-12-18",
+          "dte": 14,
+          "premium": 450240,
+          "volume": 938,
+          "open_interest": 18,
+          "vol_oi": 52.11,
+          "mid": 4.8,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.372,
+          "score": 3.78,
+          "stale_mid": 0
+        }
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "spot": 461.91,
+      "n_contracts": 1,
+      "premium": 717640,
+      "call_premium": 717640,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 3.75,
+      "max_vol_oi": 8.79,
+      "nearest_dte": 7,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "PANW261211C00475000",
+          "right": "C",
+          "strike": 475.0,
+          "expiry": "2026-12-11",
+          "dte": 7,
+          "premium": 717640,
+          "volume": 466,
+          "open_interest": 53,
+          "vol_oi": 8.79,
+          "mid": 15.4,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.771,
+          "score": 3.75,
+          "stale_mid": 0
+        }
+      ]
+    },
+    {
+      "ticker": "LII",
+      "spot": 363.15,
+      "n_contracts": 1,
+      "premium": 390640,
+      "call_premium": 0,
+      "put_premium": 390640,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 3.65,
+      "max_vol_oi": 152.0,
+      "nearest_dte": 14,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "LII261218P00370000",
+          "right": "P",
+          "strike": 370.0,
+          "expiry": "2026-12-18",
+          "dte": 14,
+          "premium": 390640,
+          "volume": 152,
+          "open_interest": 0,
+          "vol_oi": 152.0,
+          "mid": 25.7,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.746,
+          "score": 3.65,
+          "stale_mid": 0
+        }
+      ]
+    },
+    {
+      "ticker": "ERIE",
+      "spot": 275.03,
+      "n_contracts": 1,
+      "premium": 85040,
+      "call_premium": 0,
+      "put_premium": 85040,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 2.33,
+      "max_vol_oi": 16.0,
+      "nearest_dte": 14,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "ERIE261218P00270000",
+          "right": "P",
+          "strike": 270.0,
+          "expiry": "2026-12-18",
+          "dte": 14,
+          "premium": 85040,
+          "volume": 16,
+          "open_interest": 1,
+          "vol_oi": 16.0,
+          "mid": 53.15,
+          "burst": null,
+          "side": "unknown",
+          "iv": 2.552,
+          "score": 2.33,
+          "stale_mid": 0
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "requested": 503,
+    "with_chain": 502,
+    "failed": 1,
+    "contracts": 91358,
+    "snapshots_today": 1,
+    "first_scan_of_day": true,
+    "chain_quality": {
+      "rows": 91358,
+      "tickers": 502,
+      "sources": [
+        "yfinance"
+      ],
+      "expiries": 5,
+      "symbol_disagreements": 36,
+      "oi_missing": 0.002955406204163839,
+      "volume_missing": 0.0,
+      "spot_missing": 0.0,
+      "zero_volume_share": 0.07122528952034853,
+      "usable": false
+    },
+    "gate_survivors": {
+      "dte": 67876,
+      "atm": 13977,
+      "premium": 12030,
+      "low_oi": 90935,
+      "new_positioning": 78939,
+      "quote": 5093
+    },
+    "flagged_contracts": 4
+  },
+  "errors": {
+    "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
+  },
+  "oi_confirmation": {
+    "checked": 151,
+    "confirmed": 0,
+    "share": 0.0
+  }
+}
