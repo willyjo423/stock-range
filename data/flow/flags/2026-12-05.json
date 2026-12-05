@@ -1,8 +1,9 @@
 {
   "asof": "2026-12-05",
-  "scan_at": "2026-12-05T00:56:57+00:00",
+  "scan_at": "2026-12-05T02:40:20+00:00",
   "scans": [
-    "0056"
+    "0056",
+    "0240"
   ],
   "tickers": [
     {
@@ -9831,8 +9832,8 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 67876,
-    "snapshots_today": 1,
-    "first_scan_of_day": true,
+    "snapshots_today": 2,
+    "first_scan_of_day": false,
     "chain_quality": {
       "rows": 67876,
       "tickers": 502,
@@ -9844,18 +9845,18 @@
       "oi_missing": 0.003948376451175673,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.06961223407389946,
+      "zero_volume_share": 0.06933231186280865,
       "usable": false
     },
     "gate_survivors": {
       "dte": 67876,
       "atm": 9555,
-      "premium": 10065,
-      "low_oi": 59947,
-      "new_positioning": 16882,
-      "quote": 29661
+      "premium": 2500,
+      "low_oi": 59949,
+      "new_positioning": 17082,
+      "quote": 29421
     },
-    "flagged_contracts": 960
+    "flagged_contracts": 0
   },
   "errors": {
     "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
