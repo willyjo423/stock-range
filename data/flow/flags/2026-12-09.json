@@ -1,9 +1,10 @@
 {
   "asof": "2026-12-09",
-  "scan_at": "2026-12-09T03:44:17+00:00",
+  "scan_at": "2026-12-09T05:02:55+00:00",
   "scans": [
     "0119",
-    "0344"
+    "0344",
+    "0502"
   ],
   "tickers": [
     {
@@ -8632,7 +8633,7 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 89151,
-    "snapshots_today": 2,
+    "snapshots_today": 3,
     "first_scan_of_day": false,
     "chain_quality": {
       "rows": 89151,
@@ -8651,7 +8652,7 @@
     "gate_survivors": {
       "dte": 73341,
       "atm": 14135,
-      "premium": 2180,
+      "premium": 3421,
       "low_oi": 80300,
       "new_positioning": 21351,
       "quote": 39261
