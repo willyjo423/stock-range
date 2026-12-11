@@ -1,0 +1,147 @@
+{
+  "asof": "2026-12-11",
+  "scan_at": "2026-12-11T07:39:15+00:00",
+  "scans": [
+    "0739"
+  ],
+  "tickers": [
+    {
+      "ticker": "LII",
+      "spot": 354.55,
+      "n_contracts": 1,
+      "premium": 390640,
+      "call_premium": 0,
+      "put_premium": 390640,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 3.65,
+      "max_vol_oi": 152.0,
+      "nearest_dte": 7,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "LII261218P00370000",
+          "right": "P",
+          "strike": 370.0,
+          "expiry": "2026-12-18",
+          "dte": 7,
+          "premium": 390640,
+          "volume": 152,
+          "open_interest": 0,
+          "vol_oi": 152.0,
+          "mid": 25.7,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.789,
+          "score": 3.65,
+          "stale_mid": 0
+        }
+      ]
+    },
+    {
+      "ticker": "ERIE",
+      "spot": 268.43,
+      "n_contracts": 1,
+      "premium": 85040,
+      "call_premium": 0,
+      "put_premium": 85040,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 2.33,
+      "max_vol_oi": 16.0,
+      "nearest_dte": 7,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "ERIE261218P00270000",
+          "right": "P",
+          "strike": 270.0,
+          "expiry": "2026-12-18",
+          "dte": 7,
+          "premium": 85040,
+          "volume": 16,
+          "open_interest": 1,
+          "vol_oi": 16.0,
+          "mid": 53.15,
+          "burst": null,
+          "side": "unknown",
+          "iv": 3.326,
+          "score": 2.33,
+          "stale_mid": 0
+        }
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "spot": 161.01,
+      "n_contracts": 1,
+      "premium": 376660,
+      "call_premium": 376660,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 1.86,
+      "max_vol_oi": 1.4,
+      "nearest_dte": 7,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "XOM261218C00162500",
+          "right": "C",
+          "strike": 162.5,
+          "expiry": "2026-12-18",
+          "dte": 7,
+          "premium": 376660,
+          "volume": 1018,
+          "open_interest": 728,
+          "vol_oi": 1.4,
+          "mid": 3.7,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.466,
+          "score": 1.86,
+          "stale_mid": 0
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "requested": 503,
+    "with_chain": 502,
+    "failed": 1,
+    "contracts": 100668,
+    "snapshots_today": 1,
+    "first_scan_of_day": true,
+    "chain_quality": {
+      "rows": 100668,
+      "tickers": 502,
+      "sources": [
+        "yfinance"
+      ],
+      "expiries": 7,
+      "symbol_disagreements": 0,
+      "oi_missing": 0.1306969444113323,
+      "volume_missing": 0.0,
+      "spot_missing": 0.0,
+      "zero_volume_share": 0.19289148488099495,
+      "usable": true
+    },
+    "gate_survivors": {
+      "dte": 73854,
+      "atm": 16283,
+      "premium": 11396,
+      "low_oi": 78704,
+      "new_positioning": 21706,
+      "quote": 4969
+    },
+    "flagged_contracts": 3
+  },
+  "errors": {
+    "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
+  },
+  "oi_confirmation": {
+    "checked": 10,
+    "confirmed": 0,
+    "share": 0.0
+  }
+}
