@@ -1,9 +1,10 @@
 {
   "asof": "2026-12-16",
-  "scan_at": "2026-12-16T08:31:52+00:00",
+  "scan_at": "2026-12-16T09:21:05+00:00",
   "scans": [
     "0724",
-    "0831"
+    "0831",
+    "0921"
   ],
   "tickers": [
     {
@@ -78,7 +79,7 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 88285,
-    "snapshots_today": 2,
+    "snapshots_today": 3,
     "first_scan_of_day": false,
     "chain_quality": {
       "rows": 88285,
@@ -88,19 +89,19 @@
       ],
       "expiries": 6,
       "symbol_disagreements": 0,
-      "oi_missing": 0.07114458854845104,
+      "oi_missing": 0.054629891827603784,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.08697966812029223,
+      "zero_volume_share": 0.08564308772724698,
       "usable": true
     },
     "gate_survivors": {
       "dte": 72742,
       "atm": 14057,
-      "premium": 3770,
-      "low_oi": 74099,
-      "new_positioning": 21319,
-      "quote": 4073
+      "premium": 4533,
+      "low_oi": 75540,
+      "new_positioning": 21857,
+      "quote": 4270
     },
     "flagged_contracts": 0
   },
