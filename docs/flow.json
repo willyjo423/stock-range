@@ -1,8 +1,9 @@
 {
   "asof": "2026-12-17",
-  "scan_at": "2026-12-17T00:03:14+00:00",
+  "scan_at": "2026-12-17T01:37:48+00:00",
   "scans": [
-    "0003"
+    "0003",
+    "0137"
   ],
   "tickers": [
     {
@@ -2877,6 +2878,92 @@
       ]
     },
     {
+      "ticker": "JBL",
+      "spot": 237.56,
+      "n_contracts": 4,
+      "premium": 6076090,
+      "call_premium": 6076090,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 5.26,
+      "max_vol_oi": 27.5,
+      "nearest_dte": 1,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "JBL261218C00230000",
+          "right": "C",
+          "strike": 230.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 5279780,
+          "volume": 932,
+          "open_interest": 146,
+          "vol_oi": 6.38,
+          "mid": 56.65,
+          "burst": null,
+          "side": "unknown",
+          "iv": 1.806,
+          "score": 4.26,
+          "stale_mid": 0
+        },
+        {
+          "contract": "JBL261218C00245000",
+          "right": "C",
+          "strike": 245.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 230450,
+          "volume": 55,
+          "open_interest": 2,
+          "vol_oi": 27.5,
+          "mid": 41.9,
+          "burst": null,
+          "side": "unknown",
+          "iv": 1.332,
+          "score": 2.2,
+          "stale_mid": 0
+        },
+        {
+          "contract": "JBL261218C00242500",
+          "right": "C",
+          "strike": 242.5,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 213360,
+          "volume": 48,
+          "open_interest": 2,
+          "vol_oi": 24.0,
+          "mid": 44.45,
+          "burst": null,
+          "side": "unknown",
+          "iv": 1.448,
+          "score": 2.13,
+          "stale_mid": 0
+        },
+        {
+          "contract": "JBL261218C00240000",
+          "right": "C",
+          "strike": 240.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 352500,
+          "volume": 75,
+          "open_interest": 16,
+          "vol_oi": 4.69,
+          "mid": 47.0,
+          "burst": null,
+          "side": "unknown",
+          "iv": 1.519,
+          "score": 1.68,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 2,
+      "first_seen": "2026-12-17T00:03:14+00:00"
+    },
+    {
       "ticker": "GS",
       "spot": 792.94,
       "n_contracts": 13,
@@ -4321,107 +4408,6 @@
           "side": "unknown",
           "iv": 0.52,
           "score": 1.54,
-          "stale_mid": 0
-        }
-      ]
-    },
-    {
-      "ticker": "JBL",
-      "spot": 287.42,
-      "n_contracts": 5,
-      "premium": 1372365,
-      "call_premium": 1372365,
-      "put_premium": 0,
-      "call_share": 1.0,
-      "tilt": "calls",
-      "score": 4.49,
-      "max_vol_oi": 22.0,
-      "nearest_dte": 1,
-      "looks_multileg": 0,
-      "contracts": [
-        {
-          "contract": "JBL261224C00275000",
-          "right": "C",
-          "strike": 275.0,
-          "expiry": "2026-12-24",
-          "dte": 7,
-          "premium": 270300,
-          "volume": 159,
-          "open_interest": 9,
-          "vol_oi": 17.67,
-          "mid": 17.0,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.574,
-          "score": 3.33,
-          "stale_mid": 0
-        },
-        {
-          "contract": "JBL261218C00275000",
-          "right": "C",
-          "strike": 275.0,
-          "expiry": "2026-12-18",
-          "dte": 1,
-          "premium": 309150,
-          "volume": 229,
-          "open_interest": 24,
-          "vol_oi": 9.54,
-          "mid": 13.5,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.606,
-          "score": 3.08,
-          "stale_mid": 0
-        },
-        {
-          "contract": "JBL261224C00280000",
-          "right": "C",
-          "strike": 280.0,
-          "expiry": "2026-12-24",
-          "dte": 7,
-          "premium": 149600,
-          "volume": 110,
-          "open_interest": 5,
-          "vol_oi": 22.0,
-          "mid": 13.6,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.563,
-          "score": 2.82,
-          "stale_mid": 0
-        },
-        {
-          "contract": "JBL261218C00280000",
-          "right": "C",
-          "strike": 280.0,
-          "expiry": "2026-12-18",
-          "dte": 1,
-          "premium": 554215,
-          "volume": 557,
-          "open_interest": 340,
-          "vol_oi": 1.64,
-          "mid": 9.95,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.651,
-          "score": 2.31,
-          "stale_mid": 0
-        },
-        {
-          "contract": "JBL261224C00300000",
-          "right": "C",
-          "strike": 300.0,
-          "expiry": "2026-12-24",
-          "dte": 7,
-          "premium": 89100,
-          "volume": 198,
-          "open_interest": 40,
-          "vol_oi": 4.95,
-          "mid": 4.5,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.547,
-          "score": 1.52,
           "stale_mid": 0
         }
       ]
@@ -7604,8 +7590,8 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 86804,
-    "snapshots_today": 1,
-    "first_scan_of_day": true,
+    "snapshots_today": 2,
+    "first_scan_of_day": false,
     "chain_quality": {
       "rows": 86804,
       "tickers": 502,
@@ -7622,13 +7608,13 @@
     },
     "gate_survivors": {
       "dte": 86804,
-      "atm": 13151,
-      "premium": 10212,
+      "atm": 13110,
+      "premium": 2940,
       "low_oi": 73174,
       "new_positioning": 20792,
       "quote": 34805
     },
-    "flagged_contracts": 713
+    "flagged_contracts": 4
   },
   "errors": {
     "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
