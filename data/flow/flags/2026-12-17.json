@@ -1,10 +1,11 @@
 {
   "asof": "2026-12-17",
-  "scan_at": "2026-12-17T19:46:42+00:00",
+  "scan_at": "2026-12-17T22:02:54+00:00",
   "scans": [
     "0003",
     "0137",
-    "1946"
+    "1946",
+    "2202"
   ],
   "tickers": [
     {
@@ -158,7 +159,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "MU",
@@ -311,7 +312,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "AMD",
@@ -464,7 +465,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "AAPL",
@@ -617,7 +618,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "AVGO",
@@ -923,7 +924,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "ORCL",
@@ -1075,7 +1076,8 @@
           "score": 3.44,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "DELL",
@@ -1379,7 +1381,8 @@
           "score": 1.71,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AMZN",
@@ -1531,7 +1534,8 @@
           "score": 1.72,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "MSFT",
@@ -1684,7 +1688,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "GOOGL",
@@ -1836,7 +1840,8 @@
           "score": 2.81,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "QCOM",
@@ -2141,7 +2146,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "PLTR",
@@ -2581,7 +2586,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "ACN",
@@ -3108,7 +3113,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2,
+      "times_flagged": 3,
       "first_seen": "2026-12-17T01:37:48+00:00"
     },
     {
@@ -3971,7 +3976,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "DIS",
@@ -4190,7 +4195,8 @@
           "score": 1.08,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "BA",
@@ -4510,7 +4516,8 @@
           "score": 1.82,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "CAT",
@@ -4763,7 +4770,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "PANW",
@@ -5166,7 +5173,8 @@
           "score": 0.37,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "LLY",
@@ -5437,7 +5445,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "SMCI",
@@ -5654,7 +5662,8 @@
           "score": 3.56,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "LEN",
@@ -6042,7 +6051,8 @@
           "score": 1.5,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "V",
@@ -6381,7 +6391,8 @@
           "score": 1.33,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "CB",
@@ -6901,6 +6912,76 @@
           "stale_mid": 0
         }
       ]
+    },
+    {
+      "ticker": "HD",
+      "spot": 330.11,
+      "n_contracts": 1,
+      "premium": 962412,
+      "call_premium": 0,
+      "put_premium": 962412,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 2.28,
+      "max_vol_oi": 1.33,
+      "nearest_dte": 1,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "HD261218P00345000",
+          "right": "P",
+          "strike": 345.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 962412,
+          "volume": 647,
+          "open_interest": 497,
+          "vol_oi": 1.33,
+          "mid": 14.88,
+          "burst": 0.98,
+          "side": "at ask",
+          "iv": 0.583,
+          "score": 2.28,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 2,
+      "first_seen": "2026-12-17T19:46:42+00:00"
+    },
+    {
+      "ticker": "JNJ",
+      "spot": 252.92,
+      "n_contracts": 1,
+      "premium": 829560,
+      "call_premium": 0,
+      "put_premium": 829560,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 2.25,
+      "max_vol_oi": 1.51,
+      "nearest_dte": 1,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "JNJ261218P00265000",
+          "right": "P",
+          "strike": 265.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 829560,
+          "volume": 669,
+          "open_interest": 450,
+          "vol_oi": 1.51,
+          "mid": 12.4,
+          "burst": 0.98,
+          "side": "at ask",
+          "iv": 0.724,
+          "score": 2.25,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-17T22:02:54+00:00"
     },
     {
       "ticker": "GM",
@@ -7500,56 +7581,6 @@
       ]
     },
     {
-      "ticker": "HD",
-      "spot": 328.54,
-      "n_contracts": 2,
-      "premium": 132766,
-      "call_premium": 69169,
-      "put_premium": 63597,
-      "call_share": 0.52,
-      "tilt": "two-sided",
-      "score": 1.08,
-      "max_vol_oi": 2.02,
-      "nearest_dte": 1,
-      "looks_multileg": 1,
-      "contracts": [
-        {
-          "contract": "HD261218P00327500",
-          "right": "P",
-          "strike": 327.5,
-          "expiry": "2026-12-18",
-          "dte": 1,
-          "premium": 63597,
-          "volume": 258,
-          "open_interest": 128,
-          "vol_oi": 2.02,
-          "mid": 2.46,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.349,
-          "score": 0.58,
-          "stale_mid": 0
-        },
-        {
-          "contract": "HD261218C00330000",
-          "right": "C",
-          "strike": 330.0,
-          "expiry": "2026-12-18",
-          "dte": 1,
-          "premium": 69169,
-          "volume": 263,
-          "open_interest": 186,
-          "vol_oi": 1.41,
-          "mid": 2.63,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.384,
-          "score": 0.4,
-          "stale_mid": 0
-        }
-      ]
-    },
-    {
       "ticker": "FDS",
       "spot": 302.51,
       "n_contracts": 1,
@@ -7614,6 +7645,41 @@
           "stale_mid": 0
         }
       ]
+    },
+    {
+      "ticker": "RTX",
+      "spot": 196.59,
+      "n_contracts": 1,
+      "premium": 274340,
+      "call_premium": 0,
+      "put_premium": 274340,
+      "call_share": 0.0,
+      "tilt": "puts",
+      "score": 1.0,
+      "max_vol_oi": 1.15,
+      "nearest_dte": 1,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "RTX261218P00205000",
+          "right": "P",
+          "strike": 205.0,
+          "expiry": "2026-12-18",
+          "dte": 1,
+          "premium": 274340,
+          "volume": 319,
+          "open_interest": 292,
+          "vol_oi": 1.15,
+          "mid": 8.6,
+          "burst": 0.95,
+          "side": "at bid",
+          "iv": 0.713,
+          "score": 1.0,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-17T22:02:54+00:00"
     },
     {
       "ticker": "BLK",
@@ -7753,7 +7819,7 @@
     "with_chain": 502,
     "failed": 1,
     "contracts": 86804,
-    "snapshots_today": 3,
+    "snapshots_today": 4,
     "first_scan_of_day": false,
     "chain_quality": {
       "rows": 86804,
@@ -7766,18 +7832,18 @@
       "oi_missing": 0.0620478318971476,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.07603336251785632,
+      "zero_volume_share": 0.07489286208008848,
       "usable": true
     },
     "gate_survivors": {
       "dte": 86804,
-      "atm": 13448,
-      "premium": 1535,
+      "atm": 13405,
+      "premium": 3342,
       "low_oi": 73444,
-      "new_positioning": 21099,
-      "quote": 38288
+      "new_positioning": 22429,
+      "quote": 34047
     },
-    "flagged_contracts": 130
+    "flagged_contracts": 118
   },
   "errors": {
     "NVR": "CBOE: NVR: https://cdn.cboe.com/api/global/delayed_quotes/options/NVR.json -> HTTP 403; yfinance: NVR: no expirations listed"
