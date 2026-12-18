@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:44:15+00:00",
+  "generated_at": "2026-12-18T01:41:24+00:00",
   "asof": "2026-12-16",
   "tickers": [
     {
@@ -396,7 +396,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 1.08,
-          "rel_tilt_pct": 0.39,
+          "rel_tilt_pct": 0.38,
           "skew": -0.095,
           "lean": "up"
         }
@@ -700,7 +700,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.21,
-          "rel_tilt_pct": -0.02,
+          "rel_tilt_pct": -0.03,
           "skew": -0.027,
           "lean": "flat"
         },
@@ -1276,7 +1276,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 2.08,
-          "rel_tilt_pct": 1.39,
+          "rel_tilt_pct": 1.38,
           "skew": -0.127,
           "lean": "up"
         }
@@ -1876,7 +1876,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 1.22,
-          "rel_tilt_pct": 0.53,
+          "rel_tilt_pct": 0.52,
           "skew": -0.091,
           "lean": "up"
         }
@@ -2796,7 +2796,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.83,
-          "rel_tilt_pct": 0.14,
+          "rel_tilt_pct": 0.13,
           "skew": -0.129,
           "lean": "flat"
         }
@@ -3500,7 +3500,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.26,
-          "rel_tilt_pct": 0.03,
+          "rel_tilt_pct": 0.02,
           "skew": -0.035,
           "lean": "flat"
         },
@@ -3639,6 +3639,46 @@
           "rel_tilt_pct": 0.03,
           "skew": -0.016,
           "lean": "flat"
+        }
+      }
+    },
+    {
+      "ticker": "AFL",
+      "asof": "2026-12-16",
+      "close": 112.38,
+      "trailing_vol": 0.229,
+      "horizons": {
+        "1 week": {
+          "days": 5,
+          "low": 110.48,
+          "high": 115.51,
+          "wide_low": 108.4,
+          "wide_high": 118.2,
+          "mid": 113.17,
+          "pct_low": -1.7,
+          "pct_high": 2.8,
+          "earnings_inside": 0.0,
+          "days_to_earnings": null,
+          "tilt_pct": 0.7,
+          "rel_tilt_pct": 0.47,
+          "skew": 0.005,
+          "lean": "up"
+        },
+        "1 month": {
+          "days": 21,
+          "low": 108.92,
+          "high": 119.98,
+          "wide_low": 104.01,
+          "wide_high": 123.74,
+          "mid": 114.91,
+          "pct_low": -3.1,
+          "pct_high": 6.8,
+          "earnings_inside": 0.0,
+          "days_to_earnings": null,
+          "tilt_pct": 2.23,
+          "rel_tilt_pct": 1.53,
+          "skew": -0.148,
+          "lean": "up"
         }
       }
     },
@@ -4756,7 +4796,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.71,
-          "rel_tilt_pct": 0.02,
+          "rel_tilt_pct": 0.01,
           "skew": 0.015,
           "lean": "flat"
         }
@@ -4836,7 +4876,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.28,
-          "rel_tilt_pct": -0.41,
+          "rel_tilt_pct": -0.42,
           "skew": -0.051,
           "lean": "down"
         }
@@ -5076,7 +5116,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.19,
-          "rel_tilt_pct": -0.5,
+          "rel_tilt_pct": -0.51,
           "skew": -0.04,
           "lean": "down"
         }
@@ -5180,7 +5220,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.19,
-          "rel_tilt_pct": -0.04,
+          "rel_tilt_pct": -0.05,
           "skew": -0.04,
           "lean": "flat"
         },
@@ -5716,7 +5756,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.83,
-          "rel_tilt_pct": 0.14,
+          "rel_tilt_pct": 0.13,
           "skew": -0.028,
           "lean": "flat"
         }
@@ -6076,7 +6116,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.7,
-          "rel_tilt_pct": 0.0,
+          "rel_tilt_pct": -0.0,
           "skew": -0.028,
           "lean": "flat"
         }
@@ -6500,7 +6540,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.28,
-          "rel_tilt_pct": 0.05,
+          "rel_tilt_pct": 0.04,
           "skew": -0.054,
           "lean": "flat"
         },
@@ -6756,7 +6796,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 2.05,
-          "rel_tilt_pct": 1.36,
+          "rel_tilt_pct": 1.35,
           "skew": -0.172,
           "lean": "up"
         }
@@ -7036,7 +7076,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.58,
-          "rel_tilt_pct": -0.11,
+          "rel_tilt_pct": -0.12,
           "skew": -0.002,
           "lean": "flat"
         }
@@ -7316,7 +7356,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.35,
-          "rel_tilt_pct": -0.34,
+          "rel_tilt_pct": -0.35,
           "skew": -0.026,
           "lean": "flat"
         }
@@ -7740,7 +7780,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.23,
-          "rel_tilt_pct": 0.0,
+          "rel_tilt_pct": -0.0,
           "skew": -0.022,
           "lean": "flat"
         },
@@ -7836,7 +7876,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": -1.72,
-          "rel_tilt_pct": -2.41,
+          "rel_tilt_pct": -2.42,
           "skew": 0.001,
           "lean": "down"
         }
@@ -8940,7 +8980,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.24,
-          "rel_tilt_pct": 0.01,
+          "rel_tilt_pct": 0.0,
           "skew": -0.019,
           "lean": "flat"
         },
@@ -9116,7 +9156,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.83,
-          "rel_tilt_pct": 0.14,
+          "rel_tilt_pct": 0.13,
           "skew": -0.056,
           "lean": "flat"
         }
@@ -9716,7 +9756,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 1.05,
-          "rel_tilt_pct": 0.36,
+          "rel_tilt_pct": 0.35,
           "skew": -0.063,
           "lean": "up"
         }
@@ -10420,7 +10460,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.26,
-          "rel_tilt_pct": 0.03,
+          "rel_tilt_pct": 0.02,
           "skew": -0.052,
           "lean": "flat"
         },
@@ -10620,7 +10660,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.25,
-          "rel_tilt_pct": 0.02,
+          "rel_tilt_pct": 0.01,
           "skew": -0.021,
           "lean": "flat"
         },
@@ -11796,7 +11836,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.72,
-          "rel_tilt_pct": 0.03,
+          "rel_tilt_pct": 0.02,
           "skew": -0.005,
           "lean": "flat"
         }
@@ -12716,7 +12756,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": -0.91,
-          "rel_tilt_pct": -1.6,
+          "rel_tilt_pct": -1.61,
           "skew": 0.009,
           "lean": "down"
         }
@@ -12796,7 +12836,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.69,
-          "rel_tilt_pct": -0.0,
+          "rel_tilt_pct": -0.01,
           "skew": -0.025,
           "lean": "flat"
         }
@@ -12956,7 +12996,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.4,
-          "rel_tilt_pct": -0.29,
+          "rel_tilt_pct": -0.3,
           "skew": 0.023,
           "lean": "flat"
         }
@@ -15883,46 +15923,6 @@
       }
     },
     {
-      "ticker": "AME",
-      "asof": "2026-12-16",
-      "close": 230.85,
-      "trailing_vol": 0.352,
-      "horizons": {
-        "1 week": {
-          "days": 5,
-          "low": 223.09,
-          "high": 237.63,
-          "wide_low": 215.43,
-          "wide_high": 245.85,
-          "mid": 231.24,
-          "pct_low": -3.4,
-          "pct_high": 2.9,
-          "earnings_inside": 0.0,
-          "days_to_earnings": null,
-          "tilt_pct": 0.17,
-          "rel_tilt_pct": -0.06,
-          "skew": -0.072,
-          "lean": "flat"
-        },
-        "1 month": {
-          "days": 21,
-          "low": 218.53,
-          "high": 247.54,
-          "wide_low": 201.84,
-          "wide_high": 261.96,
-          "mid": 231.62,
-          "pct_low": -5.3,
-          "pct_high": 7.2,
-          "earnings_inside": 0.0,
-          "days_to_earnings": null,
-          "tilt_pct": 0.33,
-          "rel_tilt_pct": -0.36,
-          "skew": -0.056,
-          "lean": "down"
-        }
-      }
-    },
-    {
       "ticker": "MU",
       "asof": "2026-12-16",
       "close": 801.79,
@@ -16876,7 +16876,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.57,
-          "rel_tilt_pct": -0.12,
+          "rel_tilt_pct": -0.13,
           "skew": -0.008,
           "lean": "flat"
         }
@@ -17916,7 +17916,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": -0.5,
-          "rel_tilt_pct": -1.19,
+          "rel_tilt_pct": -1.2,
           "skew": 0.091,
           "lean": "down"
         }
@@ -17996,7 +17996,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.36,
-          "rel_tilt_pct": -0.33,
+          "rel_tilt_pct": -0.34,
           "skew": -0.043,
           "lean": "flat"
         }
@@ -18356,7 +18356,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.81,
-          "rel_tilt_pct": 0.12,
+          "rel_tilt_pct": 0.11,
           "skew": -0.088,
           "lean": "flat"
         }
@@ -18396,7 +18396,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 1.02,
-          "rel_tilt_pct": 0.33,
+          "rel_tilt_pct": 0.32,
           "skew": -0.145,
           "lean": "flat"
         }
@@ -18460,7 +18460,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.26,
-          "rel_tilt_pct": 0.03,
+          "rel_tilt_pct": 0.02,
           "skew": -0.05,
           "lean": "flat"
         },
@@ -18556,7 +18556,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.75,
-          "rel_tilt_pct": 0.06,
+          "rel_tilt_pct": 0.05,
           "skew": -0.081,
           "lean": "flat"
         }
@@ -18836,7 +18836,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": -3.09,
-          "rel_tilt_pct": -3.78,
+          "rel_tilt_pct": -3.79,
           "skew": 0.117,
           "lean": "down"
         }
@@ -19756,7 +19756,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.53,
-          "rel_tilt_pct": -0.16,
+          "rel_tilt_pct": -0.17,
           "skew": -0.046,
           "lean": "flat"
         }
@@ -19836,7 +19836,7 @@
           "earnings_inside": 0.0,
           "days_to_earnings": null,
           "tilt_pct": 0.54,
-          "rel_tilt_pct": -0.15,
+          "rel_tilt_pct": -0.16,
           "skew": -0.001,
           "lean": "flat"
         }
