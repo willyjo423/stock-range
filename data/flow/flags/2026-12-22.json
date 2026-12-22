@@ -1,8 +1,9 @@
 {
   "asof": "2026-12-22",
-  "scan_at": "2026-12-22T00:32:19+00:00",
+  "scan_at": "2026-12-22T02:25:10+00:00",
   "scans": [
-    "0032"
+    "0032",
+    "0225"
   ],
   "tickers": [
     {
@@ -6747,6 +6748,75 @@
       ]
     },
     {
+      "ticker": "WMT",
+      "spot": 121.66,
+      "n_contracts": 3,
+      "premium": 999558,
+      "call_premium": 999558,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 2.53,
+      "max_vol_oi": 6.59,
+      "nearest_dte": 2,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "WMT261224C00121000",
+          "right": "C",
+          "strike": 121.0,
+          "expiry": "2026-12-24",
+          "dte": 2,
+          "premium": 378105,
+          "volume": 2730,
+          "open_interest": 471,
+          "vol_oi": 5.8,
+          "mid": 1.39,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.246,
+          "score": 1.74,
+          "stale_mid": 0
+        },
+        {
+          "contract": "WMT261224C00122000",
+          "right": "C",
+          "strike": 122.0,
+          "expiry": "2026-12-24",
+          "dte": 2,
+          "premium": 258766,
+          "volume": 3099,
+          "open_interest": 470,
+          "vol_oi": 6.59,
+          "mid": 0.83,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.236,
+          "score": 1.5,
+          "stale_mid": 0
+        },
+        {
+          "contract": "WMT261224C00120000",
+          "right": "C",
+          "strike": 120.0,
+          "expiry": "2026-12-24",
+          "dte": 2,
+          "premium": 362686,
+          "volume": 1683,
+          "open_interest": 929,
+          "vol_oi": 1.81,
+          "mid": 2.16,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.296,
+          "score": 0.86,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-22T02:25:10+00:00"
+    },
+    {
       "ticker": "RCL",
       "spot": 318.11,
       "n_contracts": 1,
@@ -7127,6 +7197,41 @@
       ]
     },
     {
+      "ticker": "WDC",
+      "spot": 366.45,
+      "n_contracts": 1,
+      "premium": 402118,
+      "call_premium": 402118,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 1.25,
+      "max_vol_oi": 2.75,
+      "nearest_dte": 9,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "WDC261231C00360000",
+          "right": "C",
+          "strike": 360.0,
+          "expiry": "2026-12-31",
+          "dte": 9,
+          "premium": 402118,
+          "volume": 239,
+          "open_interest": 87,
+          "vol_oi": 2.75,
+          "mid": 16.82,
+          "burst": null,
+          "side": "unknown",
+          "iv": 0.557,
+          "score": 1.25,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-22T02:25:10+00:00"
+    },
+    {
       "ticker": "COHR",
       "spot": 284.54,
       "n_contracts": 1,
@@ -7410,34 +7515,34 @@
   ],
   "coverage": {
     "requested": 503,
-    "with_chain": 471,
-    "failed": 32,
-    "contracts": 72198,
-    "snapshots_today": 1,
-    "first_scan_of_day": true,
+    "with_chain": 487,
+    "failed": 16,
+    "contracts": 74435,
+    "snapshots_today": 2,
+    "first_scan_of_day": false,
     "chain_quality": {
-      "rows": 72198,
-      "tickers": 471,
+      "rows": 74435,
+      "tickers": 487,
       "sources": [
         "yfinance"
       ],
       "expiries": 10,
       "symbol_disagreements": 0,
-      "oi_missing": 0.002105321477049226,
+      "oi_missing": 0.0020420501108349568,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.12576525665530902,
+      "zero_volume_share": 0.12499496204742393,
       "usable": true
     },
     "gate_survivors": {
-      "dte": 42504,
-      "atm": 14808,
-      "premium": 5795,
-      "low_oi": 69589,
-      "new_positioning": 21186,
-      "quote": 28481
+      "dte": 43708,
+      "atm": 15273,
+      "premium": 823,
+      "low_oi": 71772,
+      "new_positioning": 21823,
+      "quote": 29399
     },
-    "flagged_contracts": 1013
+    "flagged_contracts": 4
   },
   "errors": {
     "FOXA": "CBOE: FOXA: https://cdn.cboe.com/api/global/delayed_quotes/options/FOXA.json -> HTTP 403; yfinance: FOXA: no chain rows",
