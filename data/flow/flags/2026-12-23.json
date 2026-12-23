@@ -1,8 +1,9 @@
 {
   "asof": "2026-12-23",
-  "scan_at": "2026-12-23T00:45:39+00:00",
+  "scan_at": "2026-12-23T20:44:55+00:00",
   "scans": [
-    "0045"
+    "0045",
+    "2044"
   ],
   "tickers": [
     {
@@ -155,7 +156,8 @@
           "score": 4.45,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AMD",
@@ -307,7 +309,8 @@
           "score": 3.99,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "NVDA",
@@ -459,7 +462,8 @@
           "score": 3.02,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "META",
@@ -611,7 +615,8 @@
           "score": 3.9,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "TSLA",
@@ -763,7 +768,8 @@
           "score": 3.02,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AVGO",
@@ -1523,7 +1529,8 @@
           "score": 2.57,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "SNDK",
@@ -1827,7 +1834,8 @@
           "score": 1.73,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "MRNA",
@@ -1979,7 +1987,8 @@
           "score": 2.23,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "AMZN",
@@ -2131,7 +2140,8 @@
           "score": 2.51,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "MSFT",
@@ -2742,6 +2752,126 @@
       ]
     },
     {
+      "ticker": "COIN",
+      "spot": 98.34,
+      "n_contracts": 6,
+      "premium": 10606589,
+      "call_premium": 9526181,
+      "put_premium": 1080408,
+      "call_share": 0.9,
+      "tilt": "calls",
+      "score": 5.5,
+      "max_vol_oi": 243.5,
+      "nearest_dte": 8,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "COIN261231C00098000",
+          "right": "C",
+          "strike": 98.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 3206480,
+          "volume": 8608,
+          "open_interest": 36,
+          "vol_oi": 243.5,
+          "mid": 3.73,
+          "burst": 0.98,
+          "side": "mid",
+          "iv": 0.578,
+          "score": 4.21,
+          "stale_mid": 0
+        },
+        {
+          "contract": "COIN261231C00096500",
+          "right": "C",
+          "strike": 96.5,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 2668275,
+          "volume": 6030,
+          "open_interest": 43,
+          "vol_oi": 141.23,
+          "mid": 4.43,
+          "burst": 0.99,
+          "side": "mid",
+          "iv": 0.562,
+          "score": 4.08,
+          "stale_mid": 0
+        },
+        {
+          "contract": "COIN261231C00100000",
+          "right": "C",
+          "strike": 100.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 1803566,
+          "volume": 6476,
+          "open_interest": 644,
+          "vol_oi": 11.4,
+          "mid": 2.79,
+          "burst": 0.88,
+          "side": "at ask",
+          "iv": 0.572,
+          "score": 3.21,
+          "stale_mid": 0
+        },
+        {
+          "contract": "COIN261231P00095000",
+          "right": "P",
+          "strike": 95.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 1080408,
+          "volume": 5232,
+          "open_interest": 279,
+          "vol_oi": 19.59,
+          "mid": 2.06,
+          "burst": 0.96,
+          "side": "mid",
+          "iv": 0.575,
+          "score": 3.2,
+          "stale_mid": 0
+        },
+        {
+          "contract": "COIN261231C00102000",
+          "right": "C",
+          "strike": 102.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 923758,
+          "volume": 4642,
+          "open_interest": 46,
+          "vol_oi": 104.8,
+          "mid": 1.99,
+          "burst": 0.96,
+          "side": "at ask",
+          "iv": 0.562,
+          "score": 3.08,
+          "stale_mid": 0
+        },
+        {
+          "contract": "COIN261231C00101000",
+          "right": "C",
+          "strike": 101.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 924102,
+          "volume": 3924,
+          "open_interest": 71,
+          "vol_oi": 59.14,
+          "mid": 2.35,
+          "burst": 0.93,
+          "side": "mid",
+          "iv": 0.565,
+          "score": 3.01,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 2,
+      "first_seen": "2026-12-23T00:45:39+00:00"
+    },
+    {
       "ticker": "CRWD",
       "spot": 253.46,
       "n_contracts": 9,
@@ -3043,7 +3173,8 @@
           "score": 2.2,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "COHR",
@@ -3193,158 +3324,6 @@
           "side": "unknown",
           "iv": 0.732,
           "score": 2.05,
-          "stale_mid": 0
-        }
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "spot": 97.08,
-      "n_contracts": 10,
-      "premium": 2453962,
-      "call_premium": 1203686,
-      "put_premium": 1250276,
-      "call_share": 0.49,
-      "tilt": "two-sided",
-      "score": 5.12,
-      "max_vol_oi": 14.6,
-      "nearest_dte": 1,
-      "looks_multileg": 0,
-      "contracts": [
-        {
-          "contract": "COIN261224C00096000",
-          "right": "C",
-          "strike": 96.0,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 430144,
-          "volume": 1504,
-          "open_interest": 138,
-          "vol_oi": 10.9,
-          "mid": 2.86,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.8,
-          "score": 3.46,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261224P00100000",
-          "right": "P",
-          "strike": 100.0,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 862138,
-          "volume": 2065,
-          "open_interest": 495,
-          "vol_oi": 4.17,
-          "mid": 4.17,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.84,
-          "score": 3.37,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261224P00098000",
-          "right": "P",
-          "strike": 98.0,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 238005,
-          "volume": 774,
-          "open_interest": 53,
-          "vol_oi": 14.6,
-          "mid": 3.08,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.899,
-          "score": 3.16,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261224C00097500",
-          "right": "C",
-          "strike": 97.5,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 164052,
-          "volume": 744,
-          "open_interest": 221,
-          "vol_oi": 3.37,
-          "mid": 2.21,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.839,
-          "score": 1.77,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261224C00101000",
-          "right": "C",
-          "strike": 101.0,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 97650,
-          "volume": 930,
-          "open_interest": 149,
-          "vol_oi": 6.24,
-          "mid": 1.05,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.87,
-          "score": 1.77,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261231C00100000",
-          "right": "C",
-          "strike": 100.0,
-          "expiry": "2026-12-31",
-          "dte": 8,
-          "premium": 273105,
-          "volume": 867,
-          "open_interest": 644,
-          "vol_oi": 1.35,
-          "mid": 3.15,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.723,
-          "score": 1.56,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261231C00101000",
-          "right": "C",
-          "strike": 101.0,
-          "expiry": "2026-12-31",
-          "dte": 8,
-          "premium": 77550,
-          "volume": 275,
-          "open_interest": 71,
-          "vol_oi": 3.87,
-          "mid": 2.82,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.728,
-          "score": 1.22,
-          "stale_mid": 0
-        },
-        {
-          "contract": "COIN261231C00098000",
-          "right": "C",
-          "strike": 98.0,
-          "expiry": "2026-12-31",
-          "dte": 8,
-          "premium": 61225,
-          "volume": 158,
-          "open_interest": 36,
-          "vol_oi": 4.39,
-          "mid": 3.88,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.707,
-          "score": 1.11,
           "stale_mid": 0
         }
       ]
@@ -3786,7 +3765,8 @@
           "score": 1.44,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "PANW",
@@ -4242,7 +4222,8 @@
           "score": 1.03,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "NFLX",
@@ -5270,6 +5251,41 @@
       ]
     },
     {
+      "ticker": "UNP",
+      "spot": 289.25,
+      "n_contracts": 1,
+      "premium": 1980300,
+      "call_premium": 1980300,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 3.41,
+      "max_vol_oi": 8.97,
+      "nearest_dte": 8,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "UNP261231C00290000",
+          "right": "C",
+          "strike": 290.0,
+          "expiry": "2026-12-31",
+          "dte": 8,
+          "premium": 1980300,
+          "volume": 8610,
+          "open_interest": 961,
+          "vol_oi": 8.97,
+          "mid": 2.3,
+          "burst": 1.0,
+          "side": "at ask",
+          "iv": 0.152,
+          "score": 3.41,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 1,
+      "first_seen": "2026-12-23T20:44:55+00:00"
+    },
+    {
       "ticker": "COST",
       "spot": 1047.7,
       "n_contracts": 5,
@@ -5537,6 +5553,41 @@
           "stale_mid": 0
         }
       ]
+    },
+    {
+      "ticker": "SMCI",
+      "spot": 27.25,
+      "n_contracts": 1,
+      "premium": 1348191,
+      "call_premium": 1348191,
+      "put_premium": 0,
+      "call_share": 1.0,
+      "tilt": "calls",
+      "score": 3.27,
+      "max_vol_oi": 38.28,
+      "nearest_dte": 1,
+      "looks_multileg": 0,
+      "contracts": [
+        {
+          "contract": "SMCI261224C00026500",
+          "right": "C",
+          "strike": 26.5,
+          "expiry": "2026-12-24",
+          "dte": 1,
+          "premium": 1348191,
+          "volume": 16146,
+          "open_interest": 465,
+          "vol_oi": 38.28,
+          "mid": 0.83,
+          "burst": 0.91,
+          "side": "mid",
+          "iv": 0.523,
+          "score": 3.27,
+          "stale_mid": 0
+        }
+      ],
+      "times_flagged": 2,
+      "first_seen": "2026-12-23T00:45:39+00:00"
     },
     {
       "ticker": "CDNS",
@@ -6372,56 +6423,6 @@
       ]
     },
     {
-      "ticker": "SMCI",
-      "spot": 25.98,
-      "n_contracts": 2,
-      "premium": 146440,
-      "call_premium": 82239,
-      "put_premium": 64201,
-      "call_share": 0.56,
-      "tilt": "two-sided",
-      "score": 1.64,
-      "max_vol_oi": 4.33,
-      "nearest_dte": 1,
-      "looks_multileg": 1,
-      "contracts": [
-        {
-          "contract": "SMCI261224P00026000",
-          "right": "P",
-          "strike": 26.0,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 64201,
-          "volume": 1178,
-          "open_interest": 272,
-          "vol_oi": 4.33,
-          "mid": 0.54,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.697,
-          "score": 1.14,
-          "stale_mid": 0
-        },
-        {
-          "contract": "SMCI261224C00025500",
-          "right": "C",
-          "strike": 25.5,
-          "expiry": "2026-12-24",
-          "dte": 1,
-          "premium": 82239,
-          "volume": 1041,
-          "open_interest": 674,
-          "vol_oi": 1.54,
-          "mid": 0.79,
-          "burst": null,
-          "side": "unknown",
-          "iv": 0.678,
-          "score": 0.61,
-          "stale_mid": 0
-        }
-      ]
-    },
-    {
       "ticker": "BA",
       "spot": 161.02,
       "n_contracts": 2,
@@ -6788,34 +6789,34 @@
   ],
   "coverage": {
     "requested": 503,
-    "with_chain": 472,
-    "failed": 31,
-    "contracts": 72297,
-    "snapshots_today": 1,
-    "first_scan_of_day": true,
+    "with_chain": 468,
+    "failed": 35,
+    "contracts": 71811,
+    "snapshots_today": 2,
+    "first_scan_of_day": false,
     "chain_quality": {
-      "rows": 72297,
-      "tickers": 472,
+      "rows": 71811,
+      "tickers": 468,
       "sources": [
         "yfinance"
       ],
       "expiries": 10,
       "symbol_disagreements": 0,
-      "oi_missing": 0.0020194475566067747,
+      "oi_missing": 0.0019913383743437635,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.11281242651838942,
+      "zero_volume_share": 0.10654356574897997,
       "usable": true
     },
     "gate_survivors": {
-      "dte": 41095,
-      "atm": 14729,
-      "premium": 5518,
-      "low_oi": 69483,
-      "new_positioning": 20890,
-      "quote": 28369
+      "dte": 40751,
+      "atm": 14682,
+      "premium": 435,
+      "low_oi": 68819,
+      "new_positioning": 20183,
+      "quote": 30830
     },
-    "flagged_contracts": 661
+    "flagged_contracts": 50
   },
   "errors": {
     "FOXA": "CBOE: FOXA: https://cdn.cboe.com/api/global/delayed_quotes/options/FOXA.json -> HTTP 403; yfinance: FOXA: no chain rows",
