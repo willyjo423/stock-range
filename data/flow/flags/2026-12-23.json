@@ -1,9 +1,10 @@
 {
   "asof": "2026-12-23",
-  "scan_at": "2026-12-23T20:44:55+00:00",
+  "scan_at": "2026-12-23T22:55:35+00:00",
   "scans": [
     "0045",
-    "2044"
+    "2044",
+    "2255"
   ],
   "tickers": [
     {
@@ -157,7 +158,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "AMD",
@@ -310,7 +311,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "NVDA",
@@ -463,7 +464,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "META",
@@ -616,7 +617,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "TSLA",
@@ -769,7 +770,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "AVGO",
@@ -921,7 +922,8 @@
           "score": 2.83,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "LITE",
@@ -1073,7 +1075,8 @@
           "score": 0.97,
           "stale_mid": 0
         }
-      ]
+      ],
+      "times_flagged": 2
     },
     {
       "ticker": "LRCX",
@@ -2141,7 +2144,7 @@
           "stale_mid": 0
         }
       ],
-      "times_flagged": 2
+      "times_flagged": 3
     },
     {
       "ticker": "MSFT",
@@ -6789,34 +6792,34 @@
   ],
   "coverage": {
     "requested": 503,
-    "with_chain": 468,
-    "failed": 35,
-    "contracts": 71811,
-    "snapshots_today": 2,
+    "with_chain": 460,
+    "failed": 43,
+    "contracts": 70856,
+    "snapshots_today": 3,
     "first_scan_of_day": false,
     "chain_quality": {
-      "rows": 71811,
-      "tickers": 468,
+      "rows": 70856,
+      "tickers": 460,
       "sources": [
         "yfinance"
       ],
       "expiries": 10,
       "symbol_disagreements": 0,
-      "oi_missing": 0.0019913383743437635,
+      "oi_missing": 0.001989951450829852,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.10654356574897997,
+      "zero_volume_share": 0.1046488653042791,
       "usable": true
     },
     "gate_survivors": {
-      "dte": 40751,
-      "atm": 14682,
-      "premium": 435,
-      "low_oi": 68819,
-      "new_positioning": 20183,
-      "quote": 30830
+      "dte": 40242,
+      "atm": 14399,
+      "premium": 885,
+      "low_oi": 67881,
+      "new_positioning": 20216,
+      "quote": 26232
     },
-    "flagged_contracts": 50
+    "flagged_contracts": 34
   },
   "errors": {
     "FOXA": "CBOE: FOXA: https://cdn.cboe.com/api/global/delayed_quotes/options/FOXA.json -> HTTP 403; yfinance: FOXA: no chain rows",
