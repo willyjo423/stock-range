@@ -1,9 +1,10 @@
 {
   "asof": "2026-12-24",
-  "scan_at": "2026-12-24T20:42:03+00:00",
+  "scan_at": "2026-12-24T22:52:03+00:00",
   "scans": [
     "0048",
-    "2042"
+    "2042",
+    "2252"
   ],
   "tickers": [
     {
@@ -5135,34 +5136,34 @@
   ],
   "coverage": {
     "requested": 503,
-    "with_chain": 477,
-    "failed": 26,
-    "contracts": 71490,
-    "snapshots_today": 2,
+    "with_chain": 472,
+    "failed": 31,
+    "contracts": 70771,
+    "snapshots_today": 3,
     "first_scan_of_day": false,
     "chain_quality": {
-      "rows": 71490,
-      "tickers": 477,
+      "rows": 70771,
+      "tickers": 472,
       "sources": [
         "yfinance"
       ],
       "expiries": 9,
       "symbol_disagreements": 0,
-      "oi_missing": 0.00200027975940691,
+      "oi_missing": 0.002020601658871572,
       "volume_missing": 0.0,
       "spot_missing": 0.0,
-      "zero_volume_share": 0.10005595188138201,
+      "zero_volume_share": 0.101213774003476,
       "usable": true
     },
     "gate_survivors": {
-      "dte": 20189,
-      "atm": 14496,
-      "premium": 426,
-      "low_oi": 68649,
-      "new_positioning": 20398,
-      "quote": 29480
+      "dte": 19998,
+      "atm": 14371,
+      "premium": 766,
+      "low_oi": 67954,
+      "new_positioning": 20216,
+      "quote": 29076
     },
-    "flagged_contracts": 42
+    "flagged_contracts": 0
   },
   "errors": {
     "FOXA": "CBOE: FOXA: https://cdn.cboe.com/api/global/delayed_quotes/options/FOXA.json -> HTTP 403; yfinance: FOXA: no chain rows",
