@@ -36,7 +36,9 @@
           "side": "unknown",
           "iv": 0.384,
           "score": 5.56,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261228C00770000",
@@ -53,7 +55,9 @@
           "side": "unknown",
           "iv": 0.39,
           "score": 5.15,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261228C00780000",
@@ -70,7 +74,9 @@
           "side": "unknown",
           "iv": 0.388,
           "score": 5.08,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261228C00775000",
@@ -87,7 +93,9 @@
           "side": "unknown",
           "iv": 0.389,
           "score": 4.65,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261228C00765000",
@@ -104,7 +112,9 @@
           "side": "unknown",
           "iv": 0.384,
           "score": 4.41,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261228P00760000",
@@ -121,7 +131,9 @@
           "side": "unknown",
           "iv": 0.467,
           "score": 4.2,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261231C00780000",
@@ -138,7 +150,9 @@
           "side": "unknown",
           "iv": 0.512,
           "score": 4.04,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MU261230C00800000",
@@ -155,7 +169,9 @@
           "side": "unknown",
           "iv": 0.469,
           "score": 3.98,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -189,7 +205,9 @@
           "side": "unknown",
           "iv": 0.515,
           "score": 5.24,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261231C00480000",
@@ -206,7 +224,9 @@
           "side": "unknown",
           "iv": 0.515,
           "score": 4.95,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261228C00500000",
@@ -223,7 +243,9 @@
           "side": "unknown",
           "iv": 0.404,
           "score": 4.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261231C00495000",
@@ -240,7 +262,9 @@
           "side": "unknown",
           "iv": 0.503,
           "score": 4.8,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261228C00477500",
@@ -257,7 +281,9 @@
           "side": "unknown",
           "iv": 0.472,
           "score": 4.26,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261231C00497500",
@@ -274,7 +300,9 @@
           "side": "unknown",
           "iv": 0.51,
           "score": 4.12,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261228C00480000",
@@ -291,7 +319,9 @@
           "side": "unknown",
           "iv": 0.421,
           "score": 3.97,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMD261228C00502500",
@@ -308,7 +338,9 @@
           "side": "unknown",
           "iv": 0.403,
           "score": 3.94,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -342,7 +374,9 @@
           "side": "unknown",
           "iv": 0.341,
           "score": 5.31,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261231C00397500",
@@ -359,7 +393,9 @@
           "side": "unknown",
           "iv": 0.328,
           "score": 4.84,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261228C00392500",
@@ -376,7 +412,9 @@
           "side": "unknown",
           "iv": 0.253,
           "score": 4.47,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261228C00390000",
@@ -393,7 +431,9 @@
           "side": "unknown",
           "iv": 0.261,
           "score": 4.1,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261231C00402500",
@@ -410,7 +450,9 @@
           "side": "unknown",
           "iv": 0.323,
           "score": 3.94,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261230P00397500",
@@ -427,7 +469,9 @@
           "side": "unknown",
           "iv": 0.321,
           "score": 3.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261228P00392500",
@@ -444,7 +488,9 @@
           "side": "unknown",
           "iv": 0.241,
           "score": 3.85,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "TSLA261228C00387500",
@@ -461,7 +507,9 @@
           "side": "unknown",
           "iv": 0.27,
           "score": 3.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -495,7 +543,9 @@
           "side": "unknown",
           "iv": 0.416,
           "score": 4.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261228C00138000",
@@ -512,7 +562,9 @@
           "side": "unknown",
           "iv": 0.341,
           "score": 4.86,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261230P00138000",
@@ -529,7 +581,9 @@
           "side": "unknown",
           "iv": 0.402,
           "score": 4.51,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261228C00139000",
@@ -546,7 +600,9 @@
           "side": "unknown",
           "iv": 0.341,
           "score": 4.23,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261231P00146000",
@@ -563,7 +619,9 @@
           "side": "unknown",
           "iv": 0.429,
           "score": 4.01,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261230C00136000",
@@ -580,7 +638,9 @@
           "side": "unknown",
           "iv": 0.44,
           "score": 3.48,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261230C00137000",
@@ -597,7 +657,9 @@
           "side": "unknown",
           "iv": 0.423,
           "score": 3.45,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NVDA261228P00139000",
@@ -614,7 +676,9 @@
           "side": "unknown",
           "iv": 0.328,
           "score": 2.91,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -648,7 +712,9 @@
           "side": "unknown",
           "iv": 0.61,
           "score": 5.48,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231C00096500",
@@ -665,7 +731,9 @@
           "side": "unknown",
           "iv": 0.612,
           "score": 5.33,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231C00100000",
@@ -682,7 +750,9 @@
           "side": "unknown",
           "iv": 0.623,
           "score": 4.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231P00095000",
@@ -699,7 +769,9 @@
           "side": "unknown",
           "iv": 0.613,
           "score": 4.6,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231C00101000",
@@ -716,7 +788,9 @@
           "side": "unknown",
           "iv": 0.623,
           "score": 4.5,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231C00102000",
@@ -733,7 +807,9 @@
           "side": "unknown",
           "iv": 0.61,
           "score": 4.45,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231P00098000",
@@ -750,7 +826,9 @@
           "side": "unknown",
           "iv": 0.637,
           "score": 2.43,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COIN261231P00102000",
@@ -767,7 +845,9 @@
           "side": "unknown",
           "iv": 0.559,
           "score": 2.22,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -801,7 +881,9 @@
           "side": "unknown",
           "iv": 0.285,
           "score": 4.63,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261228C00400000",
@@ -818,7 +900,9 @@
           "side": "unknown",
           "iv": 0.288,
           "score": 4.08,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261231C00415000",
@@ -835,7 +919,9 @@
           "side": "unknown",
           "iv": 0.351,
           "score": 3.38,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261230P00390000",
@@ -852,7 +938,9 @@
           "side": "unknown",
           "iv": 0.357,
           "score": 2.97,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261231C00397500",
@@ -869,7 +957,9 @@
           "side": "unknown",
           "iv": 0.365,
           "score": 2.34,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261231C00395000",
@@ -886,7 +976,9 @@
           "side": "unknown",
           "iv": 0.379,
           "score": 2.33,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261228C00395000",
@@ -903,7 +995,9 @@
           "side": "unknown",
           "iv": 0.32,
           "score": 2.23,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AVGO261231C00402500",
@@ -920,7 +1014,9 @@
           "side": "unknown",
           "iv": 0.376,
           "score": 2.14,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -953,7 +1049,9 @@
           "side": "unknown",
           "iv": 0.562,
           "score": 5.28,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231C00167500",
@@ -970,7 +1068,9 @@
           "side": "unknown",
           "iv": 0.541,
           "score": 4.88,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231C00160000",
@@ -987,7 +1087,9 @@
           "side": "unknown",
           "iv": 0.547,
           "score": 2.69,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231P00160000",
@@ -1004,7 +1106,9 @@
           "side": "unknown",
           "iv": 0.54,
           "score": 1.9,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231C00157500",
@@ -1021,7 +1125,9 @@
           "side": "unknown",
           "iv": 0.521,
           "score": 1.25,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231C00172500",
@@ -1038,7 +1144,9 @@
           "side": "unknown",
           "iv": 0.527,
           "score": 0.81,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRVL261231P00157500",
@@ -1055,7 +1163,9 @@
           "side": "unknown",
           "iv": 0.562,
           "score": 0.19,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -1088,7 +1198,9 @@
           "side": "unknown",
           "iv": 0.638,
           "score": 5.66,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRNA261231C00255000",
@@ -1105,7 +1217,9 @@
           "side": "unknown",
           "iv": 0.656,
           "score": 5.26,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRNA261231C00252500",
@@ -1122,7 +1236,9 @@
           "side": "unknown",
           "iv": 0.634,
           "score": 1.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRNA261231C00242500",
@@ -1139,7 +1255,9 @@
           "side": "unknown",
           "iv": 0.645,
           "score": 0.57,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -1173,7 +1291,9 @@
           "side": "unknown",
           "iv": 0.17,
           "score": 4.27,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261231P00272500",
@@ -1190,7 +1310,9 @@
           "side": "unknown",
           "iv": 0.221,
           "score": 3.61,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261231P00270000",
@@ -1207,7 +1329,9 @@
           "side": "unknown",
           "iv": 0.23,
           "score": 3.57,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261228P00270000",
@@ -1224,7 +1348,9 @@
           "side": "unknown",
           "iv": 0.174,
           "score": 3.14,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261228P00275000",
@@ -1241,7 +1367,9 @@
           "side": "unknown",
           "iv": 0.168,
           "score": 3.11,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261228C00265000",
@@ -1258,7 +1386,9 @@
           "side": "unknown",
           "iv": 0.277,
           "score": 3.05,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261230C00275000",
@@ -1275,7 +1405,9 @@
           "side": "unknown",
           "iv": 0.218,
           "score": 3.05,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMZN261231C00272500",
@@ -1292,7 +1424,9 @@
           "side": "unknown",
           "iv": 0.243,
           "score": 2.98,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -1326,7 +1460,9 @@
           "side": "unknown",
           "iv": 0.272,
           "score": 4.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261228C00295000",
@@ -1343,7 +1479,9 @@
           "side": "unknown",
           "iv": 0.204,
           "score": 4.17,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261228C00287500",
@@ -1360,7 +1498,9 @@
           "side": "unknown",
           "iv": 0.214,
           "score": 2.73,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261228C00290000",
@@ -1377,7 +1517,9 @@
           "side": "unknown",
           "iv": 0.201,
           "score": 2.44,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261230C00280000",
@@ -1394,7 +1536,9 @@
           "side": "unknown",
           "iv": 0.362,
           "score": 1.59,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261228C00292500",
@@ -1411,7 +1555,9 @@
           "side": "unknown",
           "iv": 0.202,
           "score": 1.53,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261230C00290000",
@@ -1428,7 +1574,9 @@
           "side": "unknown",
           "iv": 0.261,
           "score": 1.5,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOGL261231C00287500",
@@ -1445,7 +1593,9 @@
           "side": "unknown",
           "iv": 0.286,
           "score": 1.33,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -1478,7 +1628,9 @@
           "side": "unknown",
           "iv": 0.334,
           "score": 3.72,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261231C00740000",
@@ -1495,7 +1647,9 @@
           "side": "unknown",
           "iv": 0.283,
           "score": 3.6,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261230C00742500",
@@ -1512,7 +1666,9 @@
           "side": "unknown",
           "iv": 0.268,
           "score": 3.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261230C00725000",
@@ -1529,7 +1685,9 @@
           "side": "unknown",
           "iv": 0.281,
           "score": 3.07,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261228C00725000",
@@ -1546,7 +1704,9 @@
           "side": "unknown",
           "iv": 0.224,
           "score": 2.88,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261230C00740000",
@@ -1563,7 +1723,9 @@
           "side": "unknown",
           "iv": 0.267,
           "score": 2.57,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261231P00715000",
@@ -1580,7 +1742,9 @@
           "side": "unknown",
           "iv": 0.283,
           "score": 2.45,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "META261231P00725000",
@@ -1597,7 +1761,9 @@
           "side": "unknown",
           "iv": 0.278,
           "score": 2.39,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -1631,7 +1797,9 @@
           "side": "unknown",
           "iv": 0.374,
           "score": 4.55,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231P00205000",
@@ -1648,7 +1816,9 @@
           "side": "unknown",
           "iv": 0.363,
           "score": 4.12,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231P00202500",
@@ -1665,7 +1835,9 @@
           "side": "unknown",
           "iv": 0.375,
           "score": 3.56,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231P00207500",
@@ -1682,7 +1854,9 @@
           "side": "unknown",
           "iv": 0.36,
           "score": 3.39,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231C00212500",
@@ -1699,7 +1873,9 @@
           "side": "unknown",
           "iv": 0.357,
           "score": 2.54,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231C00217500",
@@ -1716,7 +1892,9 @@
           "side": "unknown",
           "iv": 0.352,
           "score": 2.18,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PLTR261231C00202500",
@@ -1733,7 +1911,9 @@
           "side": "unknown",
           "iv": 0.398,
           "score": 1.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -1766,7 +1946,9 @@
           "side": "unknown",
           "iv": 0.131,
           "score": 3.88,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261231C00342500",
@@ -1783,7 +1965,9 @@
           "side": "unknown",
           "iv": 0.185,
           "score": 3.67,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261228P00340000",
@@ -1800,7 +1984,9 @@
           "side": "unknown",
           "iv": 0.141,
           "score": 3.65,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261228C00342500",
@@ -1817,7 +2003,9 @@
           "side": "unknown",
           "iv": 0.133,
           "score": 3.34,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261228P00345000",
@@ -1834,7 +2022,9 @@
           "side": "unknown",
           "iv": 0.163,
           "score": 3.0,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261230C00347500",
@@ -1851,7 +2041,9 @@
           "side": "unknown",
           "iv": 0.161,
           "score": 3.0,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261228P00342500",
@@ -1868,7 +2060,9 @@
           "side": "unknown",
           "iv": 0.125,
           "score": 2.66,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AAPL261228C00340000",
@@ -1885,7 +2079,9 @@
           "side": "unknown",
           "iv": 0.147,
           "score": 2.19,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -1919,7 +2115,9 @@
           "side": "unknown",
           "iv": 0.523,
           "score": 4.5,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "HOOD261231C00076000",
@@ -1936,7 +2134,9 @@
           "side": "unknown",
           "iv": 0.543,
           "score": 3.54,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "HOOD261231C00078000",
@@ -1953,7 +2153,9 @@
           "side": "unknown",
           "iv": 0.535,
           "score": 2.91,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "HOOD261231P00076000",
@@ -1970,7 +2172,9 @@
           "side": "unknown",
           "iv": 0.54,
           "score": 2.18,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "HOOD261231P00075000",
@@ -1987,7 +2191,9 @@
           "side": "unknown",
           "iv": 0.515,
           "score": 1.0,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2020,7 +2226,9 @@
           "side": "unknown",
           "iv": 0.708,
           "score": 4.63,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "SNDK261231C00085000",
@@ -2037,7 +2245,9 @@
           "side": "unknown",
           "iv": 0.723,
           "score": 3.56,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "SNDK261231C00086250",
@@ -2054,7 +2264,9 @@
           "side": "unknown",
           "iv": 0.721,
           "score": 2.27,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "SNDK261231C00088000",
@@ -2071,7 +2283,9 @@
           "side": "unknown",
           "iv": 0.692,
           "score": 1.32,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2104,7 +2318,9 @@
           "side": "unknown",
           "iv": 0.266,
           "score": 3.73,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NFLX261231C00066000",
@@ -2121,7 +2337,9 @@
           "side": "unknown",
           "iv": 0.274,
           "score": 2.87,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NFLX261231P00063000",
@@ -2138,7 +2356,9 @@
           "side": "unknown",
           "iv": 0.272,
           "score": 2.39,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NFLX261231P00064000",
@@ -2155,7 +2375,9 @@
           "side": "unknown",
           "iv": 0.271,
           "score": 2.34,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NFLX261231P00067000",
@@ -2172,7 +2394,9 @@
           "side": "unknown",
           "iv": 0.435,
           "score": 2.1,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NFLX261231C00067000",
@@ -2189,7 +2413,9 @@
           "side": "unknown",
           "iv": 0.274,
           "score": 1.67,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2222,7 +2448,9 @@
           "side": "unknown",
           "iv": 0.587,
           "score": 3.31,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231C00217500",
@@ -2239,7 +2467,9 @@
           "side": "unknown",
           "iv": 0.638,
           "score": 3.11,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231P00210000",
@@ -2256,7 +2486,9 @@
           "side": "unknown",
           "iv": 0.651,
           "score": 2.94,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231C00210000",
@@ -2273,7 +2505,9 @@
           "side": "unknown",
           "iv": 0.633,
           "score": 2.76,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231C00215000",
@@ -2290,7 +2524,9 @@
           "side": "unknown",
           "iv": 0.647,
           "score": 2.61,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231C00222500",
@@ -2307,7 +2543,9 @@
           "side": "unknown",
           "iv": 0.638,
           "score": 2.47,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231C00225000",
@@ -2324,7 +2562,9 @@
           "side": "unknown",
           "iv": 0.634,
           "score": 1.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BE261231P00220000",
@@ -2341,7 +2581,9 @@
           "side": "unknown",
           "iv": 0.697,
           "score": 1.41,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2374,7 +2616,9 @@
           "side": "unknown",
           "iv": 0.191,
           "score": 4.71,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2407,7 +2651,9 @@
           "side": "unknown",
           "iv": 0.259,
           "score": 3.04,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261228C00457500",
@@ -2424,7 +2670,9 @@
           "side": "unknown",
           "iv": 0.182,
           "score": 2.91,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261231P00452500",
@@ -2441,7 +2689,9 @@
           "side": "unknown",
           "iv": 0.257,
           "score": 2.69,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261228C00460000",
@@ -2458,7 +2708,9 @@
           "side": "unknown",
           "iv": 0.174,
           "score": 1.92,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261228P00455000",
@@ -2475,7 +2727,9 @@
           "side": "unknown",
           "iv": 0.186,
           "score": 1.47,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261228C00465000",
@@ -2492,7 +2746,9 @@
           "side": "unknown",
           "iv": 0.177,
           "score": 1.33,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261231C00462500",
@@ -2509,7 +2765,9 @@
           "side": "unknown",
           "iv": 0.258,
           "score": 1.3,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MSFT261228C00450000",
@@ -2526,7 +2784,9 @@
           "side": "unknown",
           "iv": 0.209,
           "score": 1.05,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2
@@ -2560,7 +2820,9 @@
           "side": "unknown",
           "iv": 0.39,
           "score": 4.58,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2593,7 +2855,9 @@
           "side": "unknown",
           "iv": 0.582,
           "score": 3.88,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "NOW261231C00080000",
@@ -2610,7 +2874,9 @@
           "side": "unknown",
           "iv": 0.402,
           "score": 0.43,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2643,7 +2909,9 @@
           "side": "unknown",
           "iv": 0.533,
           "score": 3.55,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "INTC261231C00058000",
@@ -2660,7 +2928,9 @@
           "side": "unknown",
           "iv": 0.542,
           "score": 3.36,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "INTC261231P00056000",
@@ -2677,7 +2947,9 @@
           "side": "unknown",
           "iv": 0.535,
           "score": 2.09,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2710,7 +2982,9 @@
           "side": "unknown",
           "iv": 0.205,
           "score": 3.83,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AXP261231C00300000",
@@ -2727,7 +3001,9 @@
           "side": "unknown",
           "iv": 0.231,
           "score": 0.96,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2760,7 +3036,9 @@
           "side": "unknown",
           "iv": 0.504,
           "score": 3.78,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GNRC261231C00215000",
@@ -2777,7 +3055,9 @@
           "side": "unknown",
           "iv": 0.539,
           "score": 2.57,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -2810,7 +3090,9 @@
           "side": "mid",
           "iv": 0.469,
           "score": 3.72,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "LITE261231C00660000",
@@ -2827,7 +3109,9 @@
           "side": "at bid",
           "iv": 0.467,
           "score": 3.56,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2,
@@ -2862,7 +3146,9 @@
           "side": "at bid",
           "iv": 0.332,
           "score": 4.14,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 2,
@@ -2897,7 +3183,9 @@
           "side": "unknown",
           "iv": 0.268,
           "score": 2.59,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231P00282500",
@@ -2914,7 +3202,9 @@
           "side": "unknown",
           "iv": 0.274,
           "score": 2.54,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231C00287500",
@@ -2931,7 +3221,9 @@
           "side": "unknown",
           "iv": 0.271,
           "score": 2.12,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231P00292500",
@@ -2948,7 +3240,9 @@
           "side": "unknown",
           "iv": 0.264,
           "score": 2.01,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231C00292500",
@@ -2965,7 +3259,9 @@
           "side": "unknown",
           "iv": 0.271,
           "score": 1.91,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231P00280000",
@@ -2982,7 +3278,9 @@
           "side": "unknown",
           "iv": 0.264,
           "score": 1.11,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "GOOG261231P00285000",
@@ -2999,7 +3297,9 @@
           "side": "unknown",
           "iv": 0.27,
           "score": 0.94,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3032,7 +3332,9 @@
           "side": "unknown",
           "iv": 0.426,
           "score": 3.05,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PANW261231P00475000",
@@ -3049,7 +3351,9 @@
           "side": "unknown",
           "iv": 0.449,
           "score": 1.88,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "PANW261231P00500000",
@@ -3066,7 +3370,9 @@
           "side": "unknown",
           "iv": 0.484,
           "score": 1.44,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3099,7 +3405,9 @@
           "side": "unknown",
           "iv": 0.471,
           "score": 2.66,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "CRWD261231C00262500",
@@ -3116,7 +3424,9 @@
           "side": "unknown",
           "iv": 0.469,
           "score": 2.16,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "CRWD261231C00265000",
@@ -3133,7 +3443,9 @@
           "side": "unknown",
           "iv": 0.466,
           "score": 2.14,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "CRWD261231P00257500",
@@ -3150,7 +3462,9 @@
           "side": "unknown",
           "iv": 0.516,
           "score": 1.93,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "CRWD261231P00255000",
@@ -3167,7 +3481,9 @@
           "side": "unknown",
           "iv": 0.472,
           "score": 1.13,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3200,7 +3516,9 @@
           "side": "unknown",
           "iv": 0.537,
           "score": 2.56,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DELL261231P00347500",
@@ -3217,7 +3535,9 @@
           "side": "unknown",
           "iv": 0.506,
           "score": 2.42,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DELL261231C00357500",
@@ -3234,7 +3554,9 @@
           "side": "unknown",
           "iv": 0.523,
           "score": 2.24,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DELL261231C00372500",
@@ -3251,7 +3573,9 @@
           "side": "unknown",
           "iv": 0.544,
           "score": 2.02,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DELL261231C00352500",
@@ -3268,7 +3592,9 @@
           "side": "unknown",
           "iv": 0.537,
           "score": 1.69,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3301,7 +3627,9 @@
           "side": "unknown",
           "iv": 0.383,
           "score": 3.16,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "MRK261231C00133000",
@@ -3318,7 +3646,9 @@
           "side": "unknown",
           "iv": 0.449,
           "score": 2.78,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3351,7 +3681,9 @@
           "side": "unknown",
           "iv": 0.512,
           "score": 3.11,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "AMAT261231P00290000",
@@ -3368,7 +3700,9 @@
           "side": "unknown",
           "iv": 0.504,
           "score": 0.23,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3401,7 +3735,9 @@
           "side": "unknown",
           "iv": 0.234,
           "score": 2.49,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "UNH261231P00347500",
@@ -3418,7 +3754,9 @@
           "side": "unknown",
           "iv": 0.233,
           "score": 1.89,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "UNH261231C00360000",
@@ -3435,7 +3773,9 @@
           "side": "unknown",
           "iv": 0.227,
           "score": 1.59,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "UNH261231C00352500",
@@ -3452,7 +3792,9 @@
           "side": "unknown",
           "iv": 0.244,
           "score": 1.07,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3485,7 +3827,9 @@
           "side": "unknown",
           "iv": 0.187,
           "score": 2.35,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "JPM261231C00312500",
@@ -3502,7 +3846,9 @@
           "side": "unknown",
           "iv": 0.179,
           "score": 1.72,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "JPM261231C00310000",
@@ -3519,7 +3865,9 @@
           "side": "unknown",
           "iv": 0.187,
           "score": 0.51,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "JPM261231P00322500",
@@ -3536,7 +3884,9 @@
           "side": "unknown",
           "iv": 0.312,
           "score": 0.3,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3569,7 +3919,9 @@
           "side": "unknown",
           "iv": 0.554,
           "score": 3.26,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3602,7 +3954,9 @@
           "side": "mid",
           "iv": 0.238,
           "score": 3.24,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ],
       "times_flagged": 1,
@@ -3637,7 +3991,9 @@
           "side": "unknown",
           "iv": 0.487,
           "score": 2.05,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "ORCL261231P00117000",
@@ -3654,7 +4010,9 @@
           "side": "unknown",
           "iv": 0.438,
           "score": 1.8,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "ORCL261231C00118000",
@@ -3671,7 +4029,9 @@
           "side": "unknown",
           "iv": 0.458,
           "score": 0.79,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "ORCL261231P00121000",
@@ -3688,7 +4048,9 @@
           "side": "unknown",
           "iv": 0.448,
           "score": 0.51,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "ORCL261231C00122000",
@@ -3705,7 +4067,9 @@
           "side": "unknown",
           "iv": 0.453,
           "score": 0.47,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3738,7 +4102,9 @@
           "side": "unknown",
           "iv": 0.496,
           "score": 3.16,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3771,7 +4137,9 @@
           "side": "unknown",
           "iv": 0.266,
           "score": 2.36,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "BA261231C00162500",
@@ -3788,7 +4156,9 @@
           "side": "unknown",
           "iv": 0.255,
           "score": 1.0,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3821,7 +4191,9 @@
           "side": "unknown",
           "iv": 0.422,
           "score": 2.8,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3854,7 +4226,9 @@
           "side": "unknown",
           "iv": 0.423,
           "score": 2.23,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "FTNT261231C00197500",
@@ -3871,7 +4245,9 @@
           "side": "unknown",
           "iv": 0.443,
           "score": 2.03,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3904,7 +4280,9 @@
           "side": "unknown",
           "iv": 0.213,
           "score": 1.92,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DIS261231C00134000",
@@ -3921,7 +4299,9 @@
           "side": "unknown",
           "iv": 0.219,
           "score": 0.68,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "DIS261231C00132000",
@@ -3938,7 +4318,9 @@
           "side": "unknown",
           "iv": 0.253,
           "score": 0.48,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -3971,7 +4353,9 @@
           "side": "unknown",
           "iv": 0.169,
           "score": 2.16,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "V261231C00440000",
@@ -3988,7 +4372,9 @@
           "side": "unknown",
           "iv": 0.175,
           "score": 0.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4021,7 +4407,9 @@
           "side": "unknown",
           "iv": 0.452,
           "score": 2.64,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4054,7 +4442,9 @@
           "side": "unknown",
           "iv": 0.436,
           "score": 2.63,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4087,7 +4477,9 @@
           "side": "unknown",
           "iv": 0.379,
           "score": 2.46,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4120,7 +4512,9 @@
           "side": "unknown",
           "iv": 0.238,
           "score": 2.46,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4153,7 +4547,9 @@
           "side": "unknown",
           "iv": 0.31,
           "score": 2.43,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4186,7 +4582,9 @@
           "side": "unknown",
           "iv": 0.269,
           "score": 2.38,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4219,7 +4617,9 @@
           "side": "unknown",
           "iv": 0.519,
           "score": 1.5,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "LRCX261231C00180000",
@@ -4236,7 +4636,9 @@
           "side": "unknown",
           "iv": 0.507,
           "score": 1.38,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "LRCX261231P00180000",
@@ -4253,7 +4655,9 @@
           "side": "unknown",
           "iv": 0.517,
           "score": 0.75,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4286,7 +4690,9 @@
           "side": "unknown",
           "iv": 0.287,
           "score": 1.79,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "UBER261231C00059000",
@@ -4303,7 +4709,9 @@
           "side": "unknown",
           "iv": 0.348,
           "score": 0.6,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4336,7 +4744,9 @@
           "side": "unknown",
           "iv": 0.293,
           "score": 2.25,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4369,7 +4779,9 @@
           "side": "unknown",
           "iv": 0.62,
           "score": 1.63,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "COHR261231C00270000",
@@ -4386,7 +4798,9 @@
           "side": "unknown",
           "iv": 0.62,
           "score": 1.23,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4419,7 +4833,9 @@
           "side": "unknown",
           "iv": 0.454,
           "score": 2.01,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4452,7 +4868,9 @@
           "side": "unknown",
           "iv": 0.322,
           "score": 1.48,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         },
         {
           "contract": "CAT261231C00575000",
@@ -4469,7 +4887,9 @@
           "side": "unknown",
           "iv": 0.373,
           "score": 0.69,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4502,7 +4922,9 @@
           "side": "unknown",
           "iv": 0.28,
           "score": 1.98,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4535,7 +4957,9 @@
           "side": "unknown",
           "iv": 0.288,
           "score": 1.92,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4568,7 +4992,9 @@
           "side": "unknown",
           "iv": 0.603,
           "score": 1.83,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4601,7 +5027,9 @@
           "side": "unknown",
           "iv": 0.223,
           "score": 1.62,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4634,7 +5062,9 @@
           "side": "unknown",
           "iv": 0.249,
           "score": 1.59,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4667,7 +5097,9 @@
           "side": "unknown",
           "iv": 0.147,
           "score": 1.58,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4700,7 +5132,9 @@
           "side": "unknown",
           "iv": 0.271,
           "score": 1.53,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4733,7 +5167,9 @@
           "side": "unknown",
           "iv": 0.402,
           "score": 1.16,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4766,7 +5202,9 @@
           "side": "unknown",
           "iv": 0.214,
           "score": 1.03,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4799,7 +5237,9 @@
           "side": "unknown",
           "iv": 0.337,
           "score": 0.86,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4832,7 +5272,9 @@
           "side": "unknown",
           "iv": 0.139,
           "score": 0.75,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4865,7 +5307,9 @@
           "side": "unknown",
           "iv": 0.172,
           "score": 0.73,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4898,7 +5342,9 @@
           "side": "unknown",
           "iv": 0.252,
           "score": 0.6,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4931,7 +5377,9 @@
           "side": "unknown",
           "iv": 0.379,
           "score": 0.57,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4964,7 +5412,9 @@
           "side": "unknown",
           "iv": 0.25,
           "score": 0.52,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -4997,7 +5447,9 @@
           "side": "unknown",
           "iv": 0.279,
           "score": 0.46,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -5030,7 +5482,9 @@
           "side": "unknown",
           "iv": 0.27,
           "score": 0.43,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -5063,7 +5517,9 @@
           "side": "unknown",
           "iv": 0.471,
           "score": 0.27,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -5096,7 +5552,9 @@
           "side": "unknown",
           "iv": 0.435,
           "score": 0.26,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     },
@@ -5129,7 +5587,9 @@
           "side": "unknown",
           "iv": 0.208,
           "score": 0.08,
-          "stale_mid": 0
+          "stale_mid": 0,
+          "oi_change": 0.0,
+          "oi_confirmed": 0
         }
       ]
     }
